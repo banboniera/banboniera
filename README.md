@@ -1,28 +1,29 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Hey%2C%20I'm%20Banbo&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32" width="100%" alt="Header" />
+## Hi, I’m Banbo
 
-I’m a software engineer building SaaS products, backend systems, and cloud infrastructure.
-I’m the founder and developer of HuggingCar, a cloud CRM platform for automotive workshops. It helps manage service records, customers, vehicles, companies, invoices, scheduling, and daily workshop workflows.
-My main stack is TypeScript, React, Python, Django, Django REST Framework, PostgreSQL, Docker, GitHub Actions, Linux, and AWS.
-I build software for real business operations: clear architecture, reliable systems, and practical workflows.
+I’m a full-stack software engineer focused on backend systems, API design and cloud infrastructure.
 
-#### Favorite tools and tech
+### [Anvilar](https://auth.anvilar.com/launchpad) · Full Stack Developer
 
-<p align="left">
-  <a href="https://github.com/tandpfun/skill-icons">
-    <img src="https://skillicons.dev/icons?i=py,django,ts,react,nextjs,redux,materialui,postgres,mongodb" alt="Languages, frameworks, and data" />
-  </a>
-</p>
+I build tools that help U.S. school districts review charter school applications and track compliance.
 
-<p align="left">
-  <a href="https://github.com/tandpfun/skill-icons">
-    <img src="https://skillicons.dev/icons?i=bun,docker,aws,git,githubactions,bash,linux,sentry" alt="Tools, infra, and services" />
-  </a>
-</p>
+- Led the migration from Amazon EKS to ECS, cutting AWS infrastructure costs by **about 50%**.
+- Upgraded **15 production microservices** from NestJS 8 to 12 and standardized deployments with reusable GitHub Actions workflows.
+- Built an AI service that drafts support replies for human review.
 
-### Contact me
+**Stack** — TypeScript, Node.js, NestJS, React, Vite, PostgreSQL, MongoDB, AWS and Docker
 
-<a href="https://www.linkedin.com/in/banboniera">
-    <img alt="LinkedIn" src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
-</a>
+### [Holuto](https://holuto.com/) · Founder
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%" alt="Footer" />
+I built Holuto, a CRM that auto repair shops have used for **over five years** to schedule work, assign mechanics and track vehicle history.
+
+- Built three REST APIs and generated TypeScript types from their OpenAPI schemas.
+- Added tests to catch redundant database queries. Automated unit and end-to-end tests with Vitest and Playwright.
+- Provisioned infrastructure with AWS CDK and set up CloudWatch monitoring for ECS.
+
+**Stack** — Python, Django REST Framework, PostgreSQL, Redis, Celery, React, TypeScript and AWS
+
+### [Skills and commands for coding agents](https://github.com/banboniera/skills)
+
+I write and refine reusable skills and commands for tasks like planning changes and reviewing code. I use ChatGPT, Claude Code, Codex and Antigravity for daily research and development.
+
+[Connect on LinkedIn](https://www.linkedin.com/in/banboniera)
